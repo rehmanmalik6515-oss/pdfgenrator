@@ -1,0 +1,237 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Image to PDF Converter — Free, No Signup, No Watermark | PDFGen AI</title>
+<meta name="description" content="Convert JPG, PNG or WEBP images to PDF for free. Drag, reorder and export instantly — processed entirely in your browser, no watermark, no upload limits.">
+<link rel="canonical" href="https://pdfgen.ai/image-to-pdf.html">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Image to PDF Converter — Free, No Signup, No Watermark | PDFGen AI">
+<meta property="og:description" content="Convert JPG, PNG or WEBP images to PDF for free. Drag, reorder and export instantly — processed entirely in your browser, no watermark, no upload limits.">
+<meta property="og:url" content="https://pdfgen.ai/image-to-pdf.html">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Image to PDF Converter — Free, No Signup, No Watermark | PDFGen AI">
+<meta name="twitter:description" content="Convert JPG, PNG or WEBP images to PDF for free. Drag, reorder and export instantly — processed entirely in your browser, no watermark, no upload limits.">
+<meta name="robots" content="index, follow">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600;700&family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/assets/css/style.css">
+
+</head>
+<body>
+<nav class="nav">
+  <div class="wrap">
+    <a href="/index.html" class="brand"><span class="brand-mark">P</span>PDFGen AI</a>
+    <div class="nav-links">
+      <a href="/index.html#tools" style="color:var(--text-hi)">Tools</a>
+      <a href="/pdf-editor.html">Editor</a>
+      <a href="/blog.html">Blog</a>
+      <a href="/index.html#faq">FAQ</a>
+    </div>
+    <a href="/index.html#tools" class="nav-cta">Open a tool →</a>
+  </div>
+</nav>
+<header class="tool-hero">
+  <div class="wrap">
+    <span class="eyebrow"><span class="dot"></span> Image to PDF</span>
+    <h1>Convert images to PDF, free and instant</h1>
+    <p class="lead">Drop in JPG, PNG or WEBP images, arrange them in the order you want, and export a single clean PDF — no watermark, no signup, and nothing uploaded to a server.</p>
+  </div>
+</header><section class="workspace">
+  <div class="wrap" style="max-width:760px;">
+    <div class="glass" style="padding:34px;">
+      <div class="dropzone" id="dz">
+        <div class="dz-icon">⬆</div>
+        <h3>Drop images here, or click to browse</h3>
+        <p>JPG, PNG or WEBP — add as many as you like</p>
+        <input type="file" id="fileInput" accept="image/jpeg,image/png,image/webp" multiple>
+      </div>
+      <div class="file-list" id="fileList"></div>
+
+      <div class="options-row" id="optsRow" style="display:none;">
+        <div class="opt-field">
+          <label>PAGE SIZE</label>
+          <select id="pageSize">
+            <option value="a4">A4</option>
+            <option value="letter">Letter</option>
+            <option value="fit">Fit to image</option>
+          </select>
+        </div>
+        <div class="opt-field">
+          <label>ORIENTATION</label>
+          <select id="orientation">
+            <option value="p">Portrait</option>
+            <option value="l">Landscape</option>
+          </select>
+        </div>
+        <div class="opt-field">
+          <label>MARGIN</label>
+          <select id="margin">
+            <option value="0">None</option>
+            <option value="20" selected>Small</option>
+            <option value="45">Large</option>
+          </select>
+        </div>
+      </div>
+
+      <div class="action-row">
+        <button class="btn btn-primary" id="convertBtn" disabled>Convert to PDF</button>
+        <button class="btn btn-ghost" id="clearBtn" style="display:none;">Clear all</button>
+        <span class="status-line" id="status"></span>
+      </div>
+    </div>
+    <div class="privacy-note">🔒 <span>Your images never leave this browser tab. Everything below runs locally — nothing is uploaded to a server.</span></div>
+  </div>
+</section><section class="section">
+  <div class="wrap">
+    <div class="section-head"><h2 style="font-size:22px;">Related tools</h2></div>
+    <div class="related-grid"><a href="/jpg-to-pdf.html" class="related-card glass">JPG to PDF</a>
+<a href="/text-to-pdf.html" class="related-card glass">Text to PDF</a>
+<a href="/merge-pdf.html" class="related-card glass">Merge PDF</a>
+<a href="/pdf-to-jpg.html" class="related-card glass">PDF to JPG</a></div>
+  </div>
+</section><section class="section">
+  <div class="wrap" style="max-width:760px;">
+    <div class="section-head"><h2 style="font-size:24px;">FAQ</h2></div>
+    <div class="glass" style="padding:8px 26px;"><div class="faq-item"><div class="faq-q">Will the images lose quality?<span class="faq-plus">+</span></div><div class="faq-a"><p>No — images are placed into the PDF at their original resolution, scaled only to fit the page you choose.</p></div></div>
+<div class="faq-item"><div class="faq-q">Can I mix JPG, PNG and WEBP in one PDF?<span class="faq-plus">+</span></div><div class="faq-a"><p>Yes, add any combination and they'll convert into a single PDF in the order you set.</p></div></div>
+<div class="faq-item"><div class="faq-q">Is there a limit on how many images I can add?<span class="faq-plus">+</span></div><div class="faq-a"><p>There's no artificial limit. The only ceiling is your device's available memory for very large batches.</p></div></div></div>
+  </div>
+</section>
+<footer>
+  <div class="wrap">
+    <div class="foot-grid">
+      <div>
+        <div class="brand" style="margin-bottom:14px;"><span class="brand-mark">P</span>PDFGen AI</div>
+        <p style="color:var(--text-dim); font-size:13.5px; line-height:1.6; max-width:280px;">
+          Free PDF tools that run in your browser. No signup, no watermarks, no file limits — your files never leave your device.
+        </p>
+      </div>
+      <div>
+        <h5>Convert</h5>
+        <a href="/image-to-pdf.html">Image to PDF</a>
+        <a href="/jpg-to-pdf.html">JPG to PDF</a>
+        <a href="/text-to-pdf.html">Text to PDF</a>
+        <a href="/pdf-to-jpg.html">PDF to JPG</a>
+      </div>
+      <div>
+        <h5>Organize</h5>
+        <a href="/merge-pdf.html">Merge PDF</a>
+        <a href="/split-pdf.html">Split PDF</a>
+        <a href="/compress-pdf.html">Compress PDF</a>
+        <a href="/pdf-editor.html">PDF Editor</a>
+      </div>
+      <div>
+        <h5>Company</h5>
+        <a href="/blog.html">Blog</a>
+        <a href="/index.html#faq">FAQ</a>
+        <a href="/index.html#privacy">Privacy</a>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <span>© 2026 PDFGen AI. All processing happens locally in your browser.</span>
+      <span>Built for people who just need their PDF done.</span>
+    </div>
+  </div>
+</footer>
+<script src="/assets/js/ui.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/jspdf/2.5.1/jspdf.umd.min.js"></script><script>
+(function(){
+  const dz = document.getElementById('dz');
+  const input = document.getElementById('fileInput');
+  const listEl = document.getElementById('fileList');
+  const convertBtn = document.getElementById('convertBtn');
+  const clearBtn = document.getElementById('clearBtn');
+  const optsRow = document.getElementById('optsRow');
+  const statusEl = document.getElementById('status');
+  let files = [];
+
+  function render(){
+    listEl.innerHTML = '';
+    files.forEach((f, i) => {
+      const row = document.createElement('div');
+      row.className = 'file-row';
+      row.draggable = true;
+      row.dataset.idx = i;
+      row.innerHTML = `<span class="drag-handle">⠿</span><div class="thumb">🖼</div><span class="fname">${f.name}</span><span class="fsize">${PDFGenUI.bytesToSize(f.size)}</span><span class="fremove">Remove</span>`;
+      row.querySelector('.fremove').onclick = () => { files.splice(i,1); render(); };
+      row.addEventListener('dragstart', e => { row.classList.add('dragging'); e.dataTransfer.setData('text/plain', i); });
+      row.addEventListener('dragend', () => row.classList.remove('dragging'));
+      row.addEventListener('dragover', e => e.preventDefault());
+      row.addEventListener('drop', e => {
+        e.preventDefault();
+        const from = +e.dataTransfer.getData('text/plain');
+        const to = +row.dataset.idx;
+        const moved = files.splice(from,1)[0];
+        files.splice(to,0,moved);
+        render();
+      });
+      listEl.appendChild(row);
+    });
+    const has = files.length > 0;
+    convertBtn.disabled = !has;
+    clearBtn.style.display = has ? 'inline-flex' : 'none';
+    optsRow.style.display = has ? 'flex' : 'none';
+  }
+
+  PDFGenUI.initDropzone(dz, input, added => { files = files.concat(added); render(); });
+  clearBtn.onclick = () => { files = []; render(); PDFGenUI.setStatus(statusEl,'',''); };
+
+  function loadImage(file){
+    return new Promise((resolve, reject) => {
+      const img = new Image();
+      const reader = new FileReader();
+      reader.onload = e => { img.onload = () => resolve(img); img.onerror = reject; img.src = e.target.result; };
+      reader.onerror = reject;
+      reader.readAsDataURL(file);
+    });
+  }
+
+  convertBtn.onclick = async () => {
+    if (!files.length) return;
+    convertBtn.disabled = true;
+    PDFGenUI.setStatus(statusEl, 'Converting ' + files.length + ' image(s)...', '');
+    try {
+      const sizeChoice = document.getElementById('pageSize').value;
+      const orientation = document.getElementById('orientation').value;
+      const margin = parseInt(document.getElementById('margin').value, 10);
+      const { jsPDF } = window.jspdf;
+      let doc = null;
+
+      for (let i = 0; i < files.length; i++) {
+        const img = await loadImage(files[i]);
+        const format = sizeChoice === 'fit' ? [img.width, img.height] : sizeChoice;
+        const pageOrientation = sizeChoice === 'fit' ? (img.width > img.height ? 'l' : 'p') : orientation;
+        if (!doc) {
+          doc = new jsPDF({ orientation: pageOrientation, unit: 'pt', format });
+        } else {
+          doc.addPage(format, pageOrientation);
+        }
+        const pageW = doc.internal.pageSize.getWidth();
+        const pageH = doc.internal.pageSize.getHeight();
+        const availW = pageW - margin * 2;
+        const availH = pageH - margin * 2;
+        const scale = Math.min(availW / img.width, availH / img.height);
+        const w = img.width * scale;
+        const h = img.height * scale;
+        const x = (pageW - w) / 2;
+        const y = (pageH - h) / 2;
+        const type = files[i].type.includes('png') ? 'PNG' : 'JPEG';
+        doc.addImage(img, type, x, y, w, h, undefined, 'FAST');
+      }
+
+      doc.save('pdfgen-ai-images.pdf');
+      PDFGenUI.setStatus(statusEl, 'Done — your PDF has downloaded.', 'ok');
+    } catch(err) {
+      console.error(err);
+      PDFGenUI.setStatus(statusEl, 'Something went wrong converting these images. Try a different file.', 'err');
+    } finally {
+      convertBtn.disabled = false;
+    }
+  };
+})();
+</script>
+</body>
+</html>
